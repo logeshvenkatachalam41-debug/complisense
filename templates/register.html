@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="post" class="card narrow">
+  <h1>Student registration</h1>
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <label>Student name<input name="name" value="{{ form.name }}" required maxlength="80"></label>
+  <label>Register number<input name="register_number" value="{{ form.register_number }}" required maxlength="20"></label>
+  <label>Email address<input type="email" name="email" value="{{ form.email }}" required maxlength="120"></label>
+  <label>Department<select name="department" required><option value="">Select</option>{% for d in departments %}<option {% if d == form.department %}selected{% endif %}>{{ d }}</option>{% endfor %}</select></label>
+  <label>Year of study<select name="year" required><option value="">Select</option>{% for y in "12345" %}<option {% if y == form.year %}selected{% endif %}>{{ y }}</option>{% endfor %}</select></label>
+  <label>Password (8+ characters)<input type="password" name="password" required minlength="8" autocomplete="new-password"></label>
+  <label>Confirm password<input type="password" name="confirm" required minlength="8" autocomplete="new-password"></label>
+  <button class="button">Register</button>
+  <p class="error" role="alert">{{ error or "" }}</p>
+</form>
+{% endblock %}

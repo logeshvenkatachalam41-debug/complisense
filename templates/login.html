@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<form method="post" class="card narrow login {{ role }}-card">
+  <h1>{{ {'principal': 'Principal', 'staff': 'Department staff', 'student': 'Student'}[role] }} login</h1>
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <label for="username">{{ 'Register number or email' if role == 'student' else 'Username' }}</label>
+  <input id="username" name="username" required autocomplete="username">
+  <label for="password">Password</label>
+  <input id="password" type="password" name="password" required autocomplete="current-password">
+  <button class="button">Login</button>
+  <p class="error" role="alert">{{ error or "" }}</p>
+  {% if role == 'student' %}<p>New student? <a href="{{ url_for('register') }}">Register here</a></p>{% endif %}
+  {% if no_principal %}<p>No Principal account yet. Run <b>create_principal.bat</b> once on this computer.</p>{% endif %}
+</form>
+{% endblock %}

@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+{% set head = g.role == 'principal' %}
+{% set page = 'principal_complaints' if head else 'history' %}
+<h1>Complaints{% if not head %} · {{ g.user.department }}{% endif %}</h1>
+<p class="filters">Show:
+  <a href="{{ url_for(page, department=selected_department or none) }}" {% if not selected %}class="on"{% endif %}>All</a>
+  {% for s in statuses %}<a href="{{ url_for(page, status=s, department=selected_department or none) }}" {% if s == selected %}class="on"{% endif %}>{{ s }}</a>{% endfor %}
+</p>
+{% if head %}
+<form method="get" class="card">
+  <input type="hidden" name="status" value="{{ selected }}">
+  <label>Department<select name="department"><option value="">All departments</option>{% for d in departments + ['Unassigned'] %}<option {% if d == selected_department %}selected{% endif %}>{{ d }}</option>{% endfor %}</select></label>
+  <button class="button">Show</button>
+</form>
+{% endif %}
+{% for r in rows %}
+<form method="post" action="{{ url_for('principal_update' if head else 'update_complaint', complaint_id=r.id) }}" class="card" id="c{{ r.id }}">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <input type="hidden" name="filter" value="{{ selected }}">
+  <input type="hidden" name="department_filter" value="{{ selected_department }}">
+  <p><span class="badge {{ r.priority|lower }}">{{ r.priority }}</span> <span class="badge s{{ r.status[0] }}">{{ r.status }}</span>
+     <b>#{{ r.id }} · {{ r.tracking_id }}</b></p>
+  {% if r.is_anonymous %}<p><span class="badge anon">Anonymous</span> · {{ r.department or 'Not assigned' }}</p>
+  {% else %}<p><b>{{ r.student_name or "Old record" }}</b> · {{ r.register_number or "no register number" }} · {{ r.department or 'Not assigned' }}</p>{% endif %}
+  <p>{{ r.complaint_text }}</p>
+  <p><small>AI category: {{ r.predicted_category }} · AI priority: {{ r.predicted_priority }} · Confidence: {{ (r.confidence * 100)|round|int }}% · Submitted: {{ r.submitted_at }} · {{ "Verified" if r.verified_category else "Not verified" }}{% if r.needs_review %} · Needs review{% endif %}</small></p>
+  <div class="fields">
+    <label>Category<select name="category">{% for c in categories %}<option {% if c == r.category %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></label>
+    <label>Priority<select name="priority">{% for p in priorities %}<option {% if p == r.priority %}selected{% endif %}>{{ p }}</option>{% endfor %}</select></label>
+    <label>Status<select name="status">{% for s in statuses %}<option {% if s == r.status %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></label>
+    {% if head %}<label>Department<select name="department"><option value="">Not assigned</option>{% for d in departments %}<option {% if d == r.department %}selected{% endif %}>{{ d }}</option>{% endfor %}</select></label>{% endif %}
+  </div>
+  {% if r.staff_review %}<div class="reply"><b>Submitted review</b><p>{{ r.staff_review }}</p><small>{{ r.reviewed_at }}</small></div>{% endif %}
+  <label>Action Taken / Staff Review<textarea name="review" rows="3" maxlength="2000">{{ r.staff_review or "" }}</textarea></label>
+  <button class="button secondary" name="action" value="verify">Verify / Update status</button>
+  <button class="button" name="action" value="review">{{ "Update Review" if r.staff_review else "Submit Review" }}</button>
+</form>
+{% else %}<p>No complaints here.</p>{% endfor %}
+{% endblock %}

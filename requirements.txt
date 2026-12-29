@@ -1,0 +1,6 @@
+flask
+werkzeug
+scikit-learn
+pandas
+numpy
+joblib

@@ -1,0 +1,495 @@
+complaint,category,priority
+A faculty member is insulting and humiliating students in class every day,Academics,High
+Our subject has no teacher and the semester exam is next week,Academics,High
+The lecturer threatens to fail students who ask questions,Academics,High
+I am wrongly barred from exams because my attendance was marked absent,Academics,High
+The staff demands money to give internal marks,Academics,High
+Half the syllabus is untouched and the university exam starts in three days,Academics,High
+My project guide refuses to sign and the submission deadline is today,Academics,High
+A professor is targeting me and deliberately cutting my internal marks,Academics,High
+The teacher makes personal comments about girl students during lectures,Academics,High
+Attendance shortage is shown wrongly and I will be detained this semester,Academics,High
+The maths professor does not come to class regularly,Academics,Medium
+Syllabus is not completed properly,Academics,Medium
+The teacher reads slides and nobody understands the subject,Academics,Medium
+Internal test marks are not yet published,Academics,Medium
+Our attendance is not updated correctly on the portal,Academics,Medium
+The timetable has two classes at the same time,Academics,Medium
+Lecture notes are not shared with students,Academics,Medium
+Doubts are never clarified by the subject staff,Academics,Medium
+Too many assignments are given on the same day,Academics,Medium
+Practical classes are replaced by theory lectures,Academics,Medium
+The elective subject allotment was not done as per our choice,Academics,Medium
+Please arrange more guest lectures from industry,Academics,Low
+Kindly upload lecture videos for revision,Academics,Low
+Suggest adding a coding practice hour in the timetable,Academics,Low
+The class notice board shows an old timetable,Academics,Low
+Request a weekly doubt clearing session,Academics,Low
+It would be good to have more quiz competitions,Academics,Low
+Please share the lesson plan at the start of the semester,Academics,Low
+The course handout has spelling mistakes,Academics,Low
+Request an additional value added course on cloud computing,Academics,Low
+The first hour could start ten minutes later,Academics,Low
+My hall ticket is not issued and the exam is tomorrow,Examination,High
+Result shows fail although I attended and wrote the paper well,Examination,High
+I was marked absent in the exam that I attended,Examination,High
+The exam registration closes today and the portal has not added my subject,Examination,High
+My arrear fee was paid but my name is missing from the exam list,Examination,High
+The question paper was from the wrong syllabus,Examination,High
+My hall ticket shows the wrong subject code and exam is in the morning,Examination,High
+Answer sheets of our class are missing,Examination,High
+My final semester result is withheld and I will lose my job offer,Examination,High
+The exam centre changed without informing and students missed the paper,Examination,High
+Revaluation result is still pending after two months,Examination,Medium
+The semester exam timetable is not announced yet,Examination,Medium
+Internal exam papers are not returned to students,Examination,Medium
+Two exams are scheduled on the same day,Examination,Medium
+My marks are totalled wrongly in the internal test,Examination,Medium
+The grade sheet has an error in my marks,Examination,Medium
+Photocopy of my answer script has not been given,Examination,Medium
+The practical exam schedule keeps changing,Examination,Medium
+The exam hall was too noisy and disturbed us,Examination,Medium
+Result publication is delayed,Examination,Medium
+Supplementary exam details are not clear,Examination,Medium
+Please provide previous year question papers,Examination,Low
+Suggest sharing the exam seating plan a day earlier,Examination,Low
+The exam notice font is too small to read,Examination,Low
+Request a sample question bank for model exams,Examination,Low
+Kindly send exam dates by message also,Examination,Low
+The answer booklet paper quality could be better,Examination,Low
+It would help to have a gap day between internal tests,Examination,Low
+The seating chart board should be placed near the entrance,Examination,Low
+Please publish a revision timetable before model exams,Examination,Low
+Request a printed copy of the exam rules,Examination,Low
+Senior students are ragging first year students at night,Ragging & Harassment,High
+A group of seniors forced me to do their work and threatened to beat me,Ragging & Harassment,High
+Someone is stalking me from college to the hostel,Ragging & Harassment,High
+A student is sending abusive messages and morphed photos to girls,Ragging & Harassment,High
+I am being bullied by my classmates and I feel unsafe to attend college,Ragging & Harassment,High
+A staff member is touching students inappropriately,Ragging & Harassment,High
+Seniors slapped a junior near the parking area,Ragging & Harassment,High
+Boys are passing vulgar comments at girls near the gate,Ragging & Harassment,High
+A classmate threatened me with a knife,Ragging & Harassment,High
+Students are being forced to drink by seniors in the hostel,Ragging & Harassment,High
+A person recorded a video of me without consent and is blackmailing me,Ragging & Harassment,High
+Some seniors make fun of my accent and it hurts me,Ragging & Harassment,Medium
+A group occupies the corridor and teases students who pass,Ragging & Harassment,Medium
+My classmates keep excluding and mocking me,Ragging & Harassment,Medium
+Offensive posts about our class are being shared in a group chat,Ragging & Harassment,Medium
+A senior keeps asking juniors to carry their bags,Ragging & Harassment,Medium
+Students shout nicknames at me during breaks,Ragging & Harassment,Medium
+Some boys whistle when girls walk past the ground,Ragging & Harassment,Medium
+A batch mate keeps taking my things to trouble me,Ragging & Harassment,Medium
+Seniors ask juniors to stand whenever they enter the canteen,Ragging & Harassment,Medium
+There is frequent fighting between two student groups,Ragging & Harassment,Medium
+A student keeps making caste based jokes in our class,Ragging & Harassment,Medium
+Please conduct an anti ragging awareness session,Ragging & Harassment,Low
+Display the anti ragging helpline on every floor,Ragging & Harassment,Low
+Suggest a mentor programme for first year students,Ragging & Harassment,Low
+Request a counselling hour for students who feel stressed,Ragging & Harassment,Low
+The anti ragging poster near the hostel has faded,Ragging & Harassment,Low
+It would help to have an orientation on respectful behaviour,Ragging & Harassment,Low
+Please share the names of the anti ragging committee members,Ragging & Harassment,Low
+Request a suggestion box for reporting bullying,Ragging & Harassment,Low
+Kindly arrange a gender sensitisation workshop,Ragging & Harassment,Low
+The complaint committee contact details are hard to find,Ragging & Harassment,Low
+There is no water in the hostel since yesterday,Hostel,High
+A snake was seen inside the hostel room,Hostel,High
+Hostel ceiling fan fell down while students were sleeping,Hostel,High
+Outsiders are entering the girls hostel at night,Hostel,High
+A student in our hostel room is very sick and the warden is not available,Hostel,High
+Theft happened in our hostel room and laptops are missing,Hostel,High
+The hostel water is dirty and many students are vomiting,Hostel,High
+Short circuit in the hostel room and smoke is coming,Hostel,High
+The hostel main gate has no security guard at night,Hostel,High
+Our hostel toilet door lock is broken in the girls block,Hostel,High
+Hostel rooms are not cleaned regularly,Hostel,Medium
+The hostel wifi does not reach the second floor rooms,Hostel,Medium
+Hot water is not available in the mornings,Hostel,Medium
+The washing machine in the hostel is not working,Hostel,Medium
+Bed bugs are troubling students in our room,Hostel,Medium
+The hostel warden behaves rudely with students,Hostel,Medium
+Too many students are put in one hostel room,Hostel,Medium
+Mosquito nets and window mesh are torn in the hostel,Hostel,Medium
+Power cut in the hostel during study hours,Hostel,Medium
+Hostel bathroom drainage is blocked,Hostel,Medium
+The study hall in the hostel is always locked,Hostel,Medium
+Please provide newspapers in the hostel reading area,Hostel,Low
+Request a longer evening outing time on weekends,Hostel,Low
+The hostel notice board is not updated,Hostel,Low
+Suggest keeping indoor games in the common room,Hostel,Low
+One cupboard handle in my hostel room is loose,Hostel,Low
+The hostel walls need painting,Hostel,Low
+Request extra clothes drying stands on the terrace,Hostel,Low
+The common room television remote is missing,Hostel,Low
+Kindly play less loud music in the hostel corridor,Hostel,Low
+It would be nice to have a water dispenser on each hostel floor,Hostel,Low
+We found a lizard in the sambar served in the canteen,Canteen & Food,High
+Many students got food poisoning after lunch in the mess,Canteen & Food,High
+There is a gas leak smell in the canteen kitchen,Canteen & Food,High
+A piece of glass was found in the food,Canteen & Food,High
+The canteen is selling expired snacks and drinks,Canteen & Food,High
+Rotten vegetables are used for cooking in the mess,Canteen & Food,High
+The canteen drinking water has worms in it,Canteen & Food,High
+A student had a severe allergic reaction after eating mislabelled food,Canteen & Food,High
+Fire broke out near the canteen stove,Canteen & Food,High
+Cockroaches are crawling inside the cooked food containers,Canteen & Food,High
+Food served in the mess is cold and stale,Canteen & Food,Medium
+The canteen prices are higher than the price list,Canteen & Food,Medium
+Canteen tables are dirty and not wiped,Canteen & Food,Medium
+The mess food is too spicy and tasteless,Canteen & Food,Medium
+Long queue at the canteen and lunch break gets over,Canteen & Food,Medium
+Plates and tumblers are not washed properly,Canteen & Food,Medium
+Flies are everywhere in the dining hall,Canteen & Food,Medium
+Canteen staff behave rudely with students,Canteen & Food,Medium
+Food gets over before the second batch arrives,Canteen & Food,Medium
+The quantity of food has reduced a lot,Canteen & Food,Medium
+The canteen does not give a bill or proper change,Canteen & Food,Medium
+Please add fresh fruit juice in the canteen,Canteen & Food,Low
+Request more vegetarian variety for breakfast,Canteen & Food,Low
+Suggest digital payment at the food counter,Canteen & Food,Low
+The menu board in the canteen is not clear,Canteen & Food,Low
+It would be good to have a few more chairs in the dining hall,Canteen & Food,Low
+Please reduce the sugar in the tea,Canteen & Food,Low
+Request a weekly special dish in the mess,Canteen & Food,Low
+The canteen could open half an hour earlier,Canteen & Food,Low
+Suggest using steel cups instead of paper cups,Canteen & Food,Low
+The snack counter music is a little loud,Canteen & Food,Low
+The college bus brakes are not working properly,Transport,High
+The bus driver was drunk while driving students,Transport,High
+College bus met with an accident and students are injured,Transport,High
+The driver uses a mobile phone while driving at high speed,Transport,High
+Smoke is coming out of the college bus engine,Transport,High
+Students are hanging on the footboard of the overcrowded bus,Transport,High
+The bus door is broken and stays open while moving,Transport,High
+The bus left a girl student alone on the road at night,Transport,High
+A bus tyre burst because it was fully worn out,Transport,High
+The van driver is racing with other vehicles with students inside,Transport,High
+The college bus is late every morning,Transport,Medium
+Bus skipped our stop and we missed the first hour,Transport,Medium
+The route five bus is too crowded,Transport,Medium
+The evening bus leaves before the lab session ends,Transport,Medium
+No college bus is available to our area,Transport,Medium
+Bus pass has not been issued even after paying the fee,Transport,Medium
+The driver behaves rudely with students,Transport,Medium
+The bus did not come today and nobody informed us,Transport,Medium
+Bus route was changed without any notice,Transport,Medium
+Bus seats are torn and springs are poking out,Transport,Medium
+The bus breaks down often on the way,Transport,Medium
+Please add a bus stop near the main road junction,Transport,Low
+Request to share the bus route map online,Transport,Low
+The bus windows are dusty,Transport,Low
+Suggest a board showing the route number clearly,Transport,Low
+It would help to have live bus tracking,Transport,Low
+The music in the college bus is loud,Transport,Low
+Please display bus timings near the gate,Transport,Low
+Request charging points inside the bus,Transport,Low
+Bus curtains need washing,Transport,Low
+Parking lines for student bikes are faded,Transport,Low
+A live electric wire is hanging near the classroom,Infrastructure,High
+The ceiling plaster fell on a student,Infrastructure,High
+There is no drinking water anywhere in the college building,Infrastructure,High
+The lift is stuck with students inside,Infrastructure,High
+A big crack in the wall makes the block look unsafe,Infrastructure,High
+Water is flooding near the electrical panel,Infrastructure,High
+The staircase railing is broken and someone may fall,Infrastructure,High
+The emergency fire exit is locked permanently,Infrastructure,High
+Sewage is overflowing into the corridor near classrooms,Infrastructure,High
+Sparks are coming from the switch board in our class,Infrastructure,High
+The classroom fans are not working,Infrastructure,Medium
+Tube lights are not working in the seminar hall,Infrastructure,Medium
+The toilets in the main block are dirty,Infrastructure,Medium
+The roof leaks into the classroom when it rains,Infrastructure,Medium
+Many benches are broken in our class,Infrastructure,Medium
+The water purifier is not working on the second floor,Infrastructure,Medium
+Dustbins are overflowing near the block,Infrastructure,Medium
+Window glass is broken in the classroom,Infrastructure,Medium
+The tap in the washroom leaks continuously,Infrastructure,Medium
+Not enough chairs for all students in the classroom,Infrastructure,Medium
+The ground is full of stones and unfit for sports,Infrastructure,Medium
+The classroom walls need repainting,Infrastructure,Low
+Please plant more trees on the campus,Infrastructure,Low
+Request more benches in the garden area,Infrastructure,Low
+The name board of our block has faded,Infrastructure,Low
+One floor tile is slightly chipped,Infrastructure,Low
+Suggest a covered walkway between the blocks,Infrastructure,Low
+Curtains in the auditorium are old,Infrastructure,Low
+Please add more dustbins near the playground,Infrastructure,Low
+The wall clock in the classroom has stopped,Infrastructure,Low
+It would be nice to have a water cooler near the office,Infrastructure,Low
+A computer in the lab is giving electric shock,Lab & IT,High
+The online exam system crashed during our test,Lab & IT,High
+Student portal is showing other students personal details,Lab & IT,High
+The UPS in the computer lab is sparking and smoking,Lab & IT,High
+Our college email accounts have been hacked,Lab & IT,High
+All project files on the lab server were deleted before the review,Lab & IT,High
+Ransomware message has appeared on the lab computers,Lab & IT,High
+The placement test website is down and the test is happening now,Lab & IT,High
+Chemical spilled in the chemistry lab and there is no safety kit,Lab & IT,High
+The network failed in the middle of the online university exam,Lab & IT,High
+The classroom projector is not working,Lab & IT,Medium
+Campus wifi is very slow,Lab & IT,Medium
+Many computers in the lab do not boot,Lab & IT,Medium
+The printer in the lab is not printing,Lab & IT,Medium
+I cannot log in to the student portal,Lab & IT,Medium
+The software needed for our practical is not installed,Lab & IT,Medium
+Keyboards and mice in the lab are damaged,Lab & IT,Medium
+The smart board touch is not responding,Lab & IT,Medium
+Internet disconnects frequently during lab hours,Lab & IT,Medium
+The portal shows an error while uploading assignments,Lab & IT,Medium
+Lab instruments are not calibrated and give wrong readings,Lab & IT,Medium
+Please update the lab software to the latest version,Lab & IT,Low
+Request dark mode in the student portal,Lab & IT,Low
+The lab computer mouse scroll is not smooth,Lab & IT,Low
+Suggest a bigger monitor for the design lab,Lab & IT,Low
+The college website looks outdated,Lab & IT,Low
+Some keyboard letters are faded,Lab & IT,Low
+Please add a search option on the portal,Lab & IT,Low
+Request lab to stay open after college hours,Lab & IT,Low
+The projector remote battery is weak,Lab & IT,Low
+It would help to have extra charging sockets in the lab,Lab & IT,Low
+A bookshelf in the library fell and injured a student,Library,High
+Short circuit and smoke in the library reading room,Library,High
+I am wrongly charged a huge fine and my hall ticket is blocked by the library,Library,High
+The library staff abused a student loudly,Library,High
+The library ceiling is leaking on electrical sockets and may cause shock,Library,High
+Library has not given no due certificate and today is the last date,Library,High
+My returned book is shown as not returned and my exam clearance is stopped,Library,High
+A stranger is harassing girl students inside the library,Library,High
+Termites have weakened a tall rack that is about to fall,Library,High
+Library fire extinguisher is empty and wires are burning,Library,High
+Required textbooks are not available in the library,Library,Medium
+The library closes too early before exams,Library,Medium
+Not enough copies of the subject reference books,Library,Medium
+The digital library computers are not working,Library,Medium
+The library is very noisy and we cannot study,Library,Medium
+Books are kept in wrong racks and hard to find,Library,Medium
+The library card has not been issued yet,Library,Medium
+Fans are not working in the reading room,Library,Medium
+The librarian does not allow us to borrow reference books,Library,Medium
+The online journal access has expired,Library,Medium
+Book issue counter takes a very long time,Library,Medium
+Please buy the latest edition of programming books,Library,Low
+Request a newspaper stand in the library,Library,Low
+Suggest an online catalogue to search books,Library,Low
+The library chairs could be more comfortable,Library,Low
+Kindly add a group discussion room,Library,Low
+Please display new arrivals near the entrance,Library,Low
+Request to borrow one more book per student,Library,Low
+The library sign boards are small,Library,Low
+It would be good to have magazines on technology,Library,Low
+Suggest quiet music free zones with clear labels,Library,Low
+Today is the last date and my scholarship form is not signed by the office,Fees & Scholarship,High
+Fee was deducted twice from my account,Fees & Scholarship,High
+I paid the fee but I am shown as defaulter and not allowed to write the exam,Fees & Scholarship,High
+The office is demanding an extra amount without any receipt,Fees & Scholarship,High
+My scholarship is cancelled due to an office mistake and I cannot pay fees,Fees & Scholarship,High
+I was sent out of class for fees although I have already paid,Fees & Scholarship,High
+The online fee payment took my money and gave no receipt and the deadline is tonight,Fees & Scholarship,High
+My original certificates are being held and I have an interview tomorrow,Fees & Scholarship,High
+A staff member asked for a bribe to process my scholarship,Fees & Scholarship,High
+The bonafide certificate is refused and the education loan closes today,Fees & Scholarship,High
+Scholarship amount has not been credited yet,Fees & Scholarship,Medium
+The fee receipt is not given by the office,Fees & Scholarship,Medium
+There is an unexplained fine added to my fee,Fees & Scholarship,Medium
+Refund of the caution deposit is pending for months,Fees & Scholarship,Medium
+The fee structure is not clearly explained,Fees & Scholarship,Medium
+The accounts counter is closed during lunch break when we are free,Fees & Scholarship,Medium
+My bonafide certificate request is pending for two weeks,Fees & Scholarship,Medium
+The office staff are not responding to my fee query,Fees & Scholarship,Medium
+Bus fee is charged although I do not use the bus,Fees & Scholarship,Medium
+The fee portal shows an old pending amount,Fees & Scholarship,Medium
+Scholarship application status is not informed,Fees & Scholarship,Medium
+Please allow fee payment by instalments,Fees & Scholarship,Low
+Request information about new scholarships on the notice board,Fees & Scholarship,Low
+Suggest a separate counter for certificate requests,Fees & Scholarship,Low
+It would help to get fee reminders by message,Fees & Scholarship,Low
+The fee receipt print is very faint,Fees & Scholarship,Low
+Please publish the office working hours,Fees & Scholarship,Low
+Request an online form for bonafide certificates,Fees & Scholarship,Low
+The queue token system could be better at the office,Fees & Scholarship,Low
+Kindly email a copy of the fee receipt,Fees & Scholarship,Low
+Suggest a help desk for scholarship guidance,Fees & Scholarship,Low
+I was removed from the placement drive list by mistake and the interview is today,Placement,High
+The company offer letter is not forwarded and the joining deadline is today,Placement,High
+The placement staff is asking money to attend the drive,Placement,High
+My resume with personal details was shared publicly without consent,Placement,High
+Eligible students were not informed and the registration closes tonight,Placement,High
+The placement officer insults students who were not selected,Placement,High
+A fake company brought by an agent collected money from students,Placement,High
+My marks are wrong in the placement database and I am rejected from tomorrow's drive,Placement,High
+The internship certificate is withheld and my job verification is today,Placement,High
+Our placement test link is not working and the test has already started,Placement,High
+Placement training classes are not conducted properly,Placement,Medium
+Very few companies visit for our department,Placement,Medium
+Drive details are announced very late,Placement,Medium
+No internship support is given to students,Placement,Medium
+Aptitude training timing clashes with regular classes,Placement,Medium
+Interview results are not communicated to students,Placement,Medium
+The placement cell does not answer our queries,Placement,Medium
+Mock interviews are not arranged,Placement,Medium
+The training material is outdated,Placement,Medium
+Core companies are not invited for our branch,Placement,Medium
+The pre placement talk hall is too small,Placement,Medium
+Please arrange a resume writing workshop,Placement,Low
+Request more aptitude practice papers,Placement,Low
+Suggest inviting alumni to share interview experience,Placement,Low
+It would be good to have a placement newsletter,Placement,Low
+Please start communication skill classes from second year,Placement,Low
+Request a list of companies visited last year,Placement,Low
+The placement notice board design could be better,Placement,Low
+Kindly record the training sessions,Placement,Low
+Suggest a coding contest every month,Placement,Low
+Request guidance on higher studies also,Placement,Low
+Faculty abuses students and we are afraid to attend the class,Academics,High
+I will be detained for wrong attendance and fees for condonation are due today,Academics,High
+No staff for our core subject and exam is tomorrow,Academics,High
+The guide is demanding money to approve our project,Academics,High
+Faculty is often absent for the lecture,Academics,Medium
+The staff teaches too fast in class,Academics,Medium
+Attendance percentage shown is incorrect,Academics,Medium
+The professor comes late and leaves early,Academics,Medium
+Subject notes and syllabus plan are not given,Academics,Medium
+Project review dates are not informed by the guide,Academics,Medium
+Please conduct revision classes,Academics,Low
+Request a seminar on research writing,Academics,Low
+Suggest more group discussions in class,Academics,Low
+It would be nice to share slides after the lecture,Academics,Low
+Exam is today and my name is not in the hall list,Examination,High
+My semester result shows absent and placement needs it tomorrow,Examination,High
+Hall ticket has wrong photo and exam starts in one hour,Examination,High
+Arrear exam registration closes tonight and the link fails,Examination,High
+Exam results are not published yet,Examination,Medium
+Internal test marks entered wrongly,Examination,Medium
+Revaluation application status is unknown,Examination,Medium
+Model exam timetable clashes with lab exam,Examination,Medium
+Mark sheet has a wrong grade,Examination,Medium
+Answer script copy is delayed,Examination,Medium
+Please release the exam schedule earlier,Examination,Low
+Request bigger seat numbers in the exam hall,Examination,Low
+Suggest a study holiday before semester exams,Examination,Low
+Kindly provide model question papers,Examination,Low
+A senior beats and threatens juniors,Ragging & Harassment,High
+A man is following girl students and taking photos,Ragging & Harassment,High
+Seniors are torturing freshers in the hostel room,Ragging & Harassment,High
+I am receiving obscene calls from a classmate,Ragging & Harassment,High
+Seniors tease and mock the juniors daily,Ragging & Harassment,Medium
+A group makes fun of my appearance,Ragging & Harassment,Medium
+Classmates spread rumours about me,Ragging & Harassment,Medium
+Some students bully me in the class group,Ragging & Harassment,Medium
+Request an awareness talk on bullying,Ragging & Harassment,Low
+Please put up anti ragging boards,Ragging & Harassment,Low
+Suggest a student buddy system,Ragging & Harassment,Low
+Kindly publish the counsellor visiting hours,Ragging & Harassment,Low
+Hostel room ceiling is leaking onto the plug point,Hostel,High
+Strangers climbed the hostel wall last night,Hostel,High
+No drinking water in the girls hostel,Hostel,High
+Hostel student fainted and there is no vehicle to reach hospital,Hostel,High
+Hostel toilets are dirty,Hostel,Medium
+The hostel room fan is not working,Hostel,Medium
+Warden does not respond to room complaints,Hostel,Medium
+Hostel cot and mattress are damaged,Hostel,Medium
+Hostel wifi is very slow,Hostel,Medium
+Water supply in the hostel stops early,Hostel,Medium
+Please paint the hostel rooms,Hostel,Low
+Request a gym in the hostel,Hostel,Low
+Suggest extending hostel study hours,Hostel,Low
+Kindly provide more mirrors in the hostel washroom,Hostel,Low
+Worms found in the mess rice,Canteen & Food,High
+A cockroach was inside my lunch plate,Canteen & Food,High
+Students are vomiting after canteen food,Canteen & Food,High
+Spoiled milk was served in the hostel mess,Canteen & Food,High
+The canteen food quality is very poor,Canteen & Food,Medium
+Canteen is very crowded at lunch,Canteen & Food,Medium
+Mess menu is never followed,Canteen & Food,Medium
+Canteen drinking water tastes bad,Canteen & Food,Medium
+Snacks are overpriced,Canteen & Food,Medium
+The dining hall wash area is dirty,Canteen & Food,Medium
+Please include more fruits in the mess menu,Canteen & Food,Low
+Request a juice counter,Canteen & Food,Low
+Suggest a feedback box in the canteen,Canteen & Food,Low
+Kindly add tables outside the canteen,Canteen & Food,Low
+Bus driver drives rashly and students are scared,Transport,High
+College bus caught fire on the way,Transport,High
+Bus has no working brake and runs on the highway,Transport,High
+A student fell from the moving college bus,Transport,High
+College bus timing is irregular,Transport,Medium
+Too many students in one bus,Transport,Medium
+Bus stop is skipped by the driver,Transport,Medium
+The bus reaches college after the first class,Transport,Medium
+Transport in charge does not respond about bus pass,Transport,Medium
+Bus fan and windows are broken,Transport,Medium
+Please add one more bus trip in the evening,Transport,Low
+Request a shelter at the bus boarding point,Transport,Low
+Suggest a bus timing board,Transport,Low
+Kindly keep the bus interior cleaner,Transport,Low
+Classroom roof is about to collapse,Infrastructure,High
+Exposed wires near the water tap can cause electric shock,Infrastructure,High
+Broken glass on the stairs injured students,Infrastructure,High
+No water in any washroom of the block,Infrastructure,High
+Classroom lights and fans need repair,Infrastructure,Medium
+Washroom doors are broken,Infrastructure,Medium
+The drainage is blocked near the building,Infrastructure,Medium
+The classroom board is damaged,Infrastructure,Medium
+Power cut in the block without generator backup,Infrastructure,Medium
+Drinking water tank is not cleaned,Infrastructure,Medium
+Please paint the corridor,Infrastructure,Low
+Request a sports room,Infrastructure,Low
+Suggest better sign boards on campus,Infrastructure,Low
+Kindly add more mirrors in the washroom,Infrastructure,Low
+The lab server crashed and project data is lost before the viva,Lab & IT,High
+Exam portal is not opening and the online test is now,Lab & IT,High
+Lab computer caught fire,Lab & IT,High
+Someone hacked my student portal account and changed details,Lab & IT,High
+Lab systems are very slow,Lab & IT,Medium
+Wifi password does not work,Lab & IT,Medium
+The projector shows no display,Lab & IT,Medium
+Lab software licence has expired,Lab & IT,Medium
+The website login page fails,Lab & IT,Medium
+Network is not available in the department lab,Lab & IT,Medium
+Please install a new code editor in the lab,Lab & IT,Low
+Request more wifi points,Lab & IT,Low
+Suggest a mobile app for the portal,Lab & IT,Low
+Kindly clean the lab keyboards,Lab & IT,Low
+Library rack collapsed on students,Library,High
+Smoke is coming from a library computer,Library,High
+Library due error has blocked my exam hall ticket today,Library,High
+A person in the library is harassing and threatening students,Library,High
+Library books are outdated,Library,Medium
+No seats available in the library,Library,Medium
+Library computer and internet are not working,Library,Medium
+Wrong fine is added to my library card,Library,Medium
+Library timing is not suitable for hostel students,Library,Medium
+Book renewal is not allowed online,Library,Medium
+Please add more study tables in the library,Library,Low
+Request more journals,Library,Low
+Suggest a book recommendation board,Library,Low
+Kindly extend library hours on holidays,Library,Low
+Fee payment deadline is today and the portal deducted money without receipt,Fees & Scholarship,High
+Scholarship verification closes today and office refuses to sign,Fees & Scholarship,High
+I am not allowed into the exam for a fee error,Fees & Scholarship,High
+The clerk demands extra money for my transfer certificate,Fees & Scholarship,High
+Scholarship is delayed for this year,Fees & Scholarship,Medium
+Fee amount shown on portal is wrong,Fees & Scholarship,Medium
+Office has not issued my bonafide certificate,Fees & Scholarship,Medium
+Caution deposit refund not received,Fees & Scholarship,Medium
+Extra fee collected without explanation,Fees & Scholarship,Medium
+Accounts office staff are rude,Fees & Scholarship,Medium
+Please accept digital payments for fees,Fees & Scholarship,Low
+Request a fee structure copy,Fees & Scholarship,Low
+Suggest online tracking for certificates,Fees & Scholarship,Low
+Kindly extend office counter timing,Fees & Scholarship,Low
+My name is missing from today's placement drive,Placement,High
+Offer letter deadline is today and the cell is not sending it,Placement,High
+A fake internship agency took money from students,Placement,High
+Students personal data was leaked by the placement portal,Placement,High
+Placement drives are not informed in time,Placement,Medium
+No placement training for our branch,Placement,Medium
+Aptitude classes are irregular,Placement,Medium
+Placement officer is not available to students,Placement,Medium
+Internship opportunities are very few,Placement,Medium
+Company shortlist is not published,Placement,Medium
+Please organise mock group discussions,Placement,Low
+Request an alumni mentoring session,Placement,Low
+Suggest interview practice on weekends,Placement,Low
+Kindly share company preparation material,Placement,Low

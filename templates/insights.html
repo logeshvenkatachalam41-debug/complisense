@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Insights · {{ title }}</h1>
+<div class="tiles">
+  <div class="card"><small>Total complaints</small><b>{{ total }}</b></div>
+  {% for s in statuses %}<div class="card"><small>{{ s }}</small><b>{{ status[s] }}</b></div>{% endfor %}
+  <div class="card"><small>Anonymous</small><b>{{ anonymous }}</b></div>
+  <div class="card"><small>Needs review</small><b>{{ review }}</b></div>
+</div>
+{% if performance %}
+<section class="card"><h2>Department performance</h2><div class="scroll"><table>
+  <tr><th>Department</th><th>Staff</th><th>Total</th><th>Pending</th><th>In Progress</th><th>Resolved</th><th>Responded</th><th>Resolved %</th></tr>
+  {% for d in performance %}<tr><td><a href="{{ url_for('principal_complaints', department=d.name) }}">{{ d.name }}</a></td><td>{{ d.staff }}</td><td>{{ d.total }}</td>
+    {% for s in statuses %}<td>{{ d.status[s] }}</td>{% endfor %}<td>{{ d.responded }}</td><td>{{ '-' if d.rate is none else d.rate ~ '%' }}</td></tr>{% endfor %}
+</table></div></section>
+{% endif %}
+<div class="grid">
+{% for name_, data in charts %}
+<section class="card"><h2>{{ name_ }}</h2>
+  {% for name, n in data %}<div class="bar"><span>{{ name }}</span><i><u style="width: {{ (n * 100 / total) if total else 0 }}%"></u></i><span>{{ n }}</span></div>
+  {% else %}<p>No complaints yet.</p>{% endfor %}
+</section>
+{% endfor %}
+<section class="card"><h2>Monthly trend</h2>
+  <div class="columns">{% for month, n in months %}<div><b>{{ n }}</b><u style="height: {{ n * 120 / peak }}px"></u><small>{{ month }}</small></div>{% else %}<p>No complaints yet.</p>{% endfor %}</div>
+</section>
+</div>
+<section class="card"><h2>Recently submitted</h2><div class="scroll"><table>
+  <tr><th>Tracking ID</th><th>Student</th><th>Department</th><th>Category</th><th>Priority</th><th>Status</th><th>Submitted</th></tr>
+  {% for r in recent %}<tr><td>{{ r.tracking_id }}</td><td>{{ 'Anonymous' if r.is_anonymous else r.student_name or "Old record" }}</td><td>{{ r.department or '-' }}</td><td>{{ r.category }}</td><td>{{ r.priority }}</td><td>{{ r.status }}</td><td>{{ r.submitted_at }}</td></tr>{% endfor %}
+</table></div></section>
+<section class="card"><h2>Recurring issues</h2>
+  {% for g_ in recurring %}<p><span class="tag">{{ g_.count }} reports</span> <b>{{ g_.category }}</b>: {{ g_.example }}</p>
+  {% else %}<p>No repeated problems found yet.</p>{% endfor %}
+</section>
+{% endblock %}

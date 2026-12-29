@@ -1,0 +1,71 @@
+Dataset: 494 complaints, staff-verified extra: 0
+
+===== CATEGORY MODEL =====
+Training: 395   Test: 99
+
+Algorithm                   CV  Accuracy  Precision   Recall  Macro F1
+Naive Bayes              75.2%     79.8%      82.3%    79.8%     79.9%
+Logistic Regression      79.0%     85.9%      87.1%    85.9%     85.8%
+Linear SVM               79.5%     84.8%      86.9%    84.8%     84.9%
+Random Forest            72.9%     79.8%      81.2%    79.8%     79.6%
+Voting Ensemble          80.3%     86.9%      88.5%    86.9%     86.9%
+
+Selected (best 5-fold CV): Voting Ensemble
+
+                      precision    recall  f1-score   support
+
+           Academics       0.83      0.56      0.67         9
+      Canteen & Food       0.89      0.89      0.89         9
+         Examination       1.00      0.89      0.94         9
+  Fees & Scholarship       0.64      1.00      0.78         9
+              Hostel       0.80      0.89      0.84         9
+      Infrastructure       1.00      1.00      1.00         9
+            Lab & IT       1.00      1.00      1.00         9
+             Library       1.00      0.89      0.94         9
+           Placement       0.70      0.78      0.74         9
+Ragging & Harassment       0.88      0.78      0.82         9
+           Transport       1.00      0.89      0.94         9
+
+            accuracy                           0.87        99
+           macro avg       0.89      0.87      0.87        99
+        weighted avg       0.89      0.87      0.87        99
+
+Confusion matrix (rows = actual, columns = predicted): Academics, Canteen & Food, Examination, Fees & Scholarship, Hostel, Infrastructure, Lab & IT, Library, Placement, Ragging & Harassment, Transport
+[[5 0 0 0 0 0 0 0 3 1 0]
+ [0 8 0 0 1 0 0 0 0 0 0]
+ [0 0 8 1 0 0 0 0 0 0 0]
+ [0 0 0 9 0 0 0 0 0 0 0]
+ [0 0 0 1 8 0 0 0 0 0 0]
+ [0 0 0 0 0 9 0 0 0 0 0]
+ [0 0 0 0 0 0 9 0 0 0 0]
+ [0 1 0 0 0 0 0 8 0 0 0]
+ [1 0 0 1 0 0 0 0 7 0 0]
+ [0 0 0 1 1 0 0 0 0 7 0]
+ [0 0 0 1 0 0 0 0 0 0 8]]
+
+===== PRIORITY MODEL =====
+Training: 395   Test: 99
+
+Algorithm                   CV  Accuracy  Precision   Recall  Macro F1
+Naive Bayes              71.4%     77.8%      78.6%    78.1%     78.3%
+Logistic Regression      73.7%     81.8%      83.6%    81.7%     82.3%
+Linear SVM               73.7%     81.8%      82.6%    82.0%     82.3%
+Random Forest            68.4%     75.8%      80.1%    75.1%     76.2%
+Voting Ensemble          73.7%     80.8%      82.3%    80.8%     81.3%
+
+Selected (best 5-fold CV): Logistic Regression
+
+              precision    recall  f1-score   support
+
+        High       0.86      0.77      0.81        31
+         Low       0.93      0.84      0.88        31
+      Medium       0.72      0.84      0.78        37
+
+    accuracy                           0.82        99
+   macro avg       0.84      0.82      0.82        99
+weighted avg       0.83      0.82      0.82        99
+
+Confusion matrix (rows = actual, columns = predicted): High, Low, Medium
+[[24  0  7]
+ [ 0 26  5]
+ [ 4  2 31]]

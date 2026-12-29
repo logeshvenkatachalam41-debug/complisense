@@ -1,0 +1,10 @@
+<article class="card">
+  <p><span class="badge {{ r.priority|lower }}">{{ r.priority }}</span>
+     <span class="badge s{{ r.status[0] }}">{{ r.status }}</span> <b>{{ r.tracking_id }}</b></p>
+  <p>{{ r.complaint_text }}</p>
+  <p><small>Category: {{ r.category }} · Department: {{ r.department or 'Not assigned' }} · Submitted: {{ r.submitted_at }}</small></p>
+  <div class="reply"><b>Action Taken / Staff Review</b>
+    {% if r.staff_review %}<p>{{ r.staff_review }}</p><small>Responded: {{ r.reviewed_at }}</small>
+    {% else %}<p>No response yet.</p>{% endif %}
+  </div>
+</article>

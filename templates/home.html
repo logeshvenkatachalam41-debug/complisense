@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="center">College Complaint Management System</h1>
+<div class="tiles portals">
+  <a class="card principal-card" href="{{ url_for('principal_login') }}"><b>Head Login</b><span>Principal: all departments</span></a>
+  <a class="card staff-card" href="{{ url_for('staff_login') }}"><b>Staff Login</b><span>Your department's complaints</span></a>
+  <a class="card student-card" href="{{ url_for('login') }}"><b>Student Login</b><span>Submit and follow your complaints</span></a>
+</div>
+<div class="card center">
+  <p><a class="button" href="{{ url_for('anonymous') }}">Submit anonymously</a> <a class="button secondary" href="{{ url_for('track') }}">Track anonymous complaint</a></p>
+</div>
+{% endblock %}

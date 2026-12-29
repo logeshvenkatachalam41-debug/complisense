@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Activity log</h1>
+<section class="card"><div class="scroll"><table>
+  <tr><th>Time</th><th>By</th><th>Department</th><th>Tracking ID</th><th>Action</th></tr>
+  {% for e in events %}<tr><td>{{ e.created_at }}</td><td>{{ e.actor_name }}{% if e.actor_role != 'student' %} ({{ e.actor_role }}){% endif %}</td><td>{{ e.department or '-' }}</td><td>{{ e.tracking_id }}</td><td>{{ e.action }}</td></tr>
+  {% else %}<tr><td colspan="5">No activity yet.</td></tr>{% endfor %}
+</table></div></section>
+{% endblock %}

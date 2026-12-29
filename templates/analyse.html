@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ 'Anonymous complaint' if anonymous else 'Submit a complaint' }}</h1>
+{% if result %}
+{% if result.self_harm %}
+<div class="card alert">You are not alone. Please talk to someone now: Tele-MANAS <strong>14416</strong> (free, 24x7). In immediate danger call <strong>112</strong>. Tell a friend, warden or counsellor near you. This form is not watched live.</div>
+{% elif result.category == "Ragging & Harassment" %}
+<div class="card alert">National Anti-Ragging Helpline: <strong>1800-180-5522</strong>. In immediate danger call <strong>112</strong>. This form is not watched live.</div>
+{% endif %}
+<section class="card">
+  <p class="success">Complaint submitted successfully.</p>
+  <p>Tracking ID: <b class="track">{{ result.tracking_id }}</b></p>
+  {% if anonymous %}<p class="error"><b>Save this ID now.</b> Write it down or take a photo. It cannot be recovered.</p>{% endif %}
+  <div class="stats">
+    <div><small>Category</small><b>{{ result.category }}</b></div>
+    <div><small>Priority</small><span class="badge {{ result.priority|lower }}">{{ result.priority }}</span></div>
+    <div><small>Confidence</small><b>{{ (result.confidence * 100)|round|int }}%</b></div>
+    <div><small>Suggested office</small><b>{{ result.department }}</b></div>
+  </div>
+  {% if result.review %}<p>Low confidence: staff will check the category.</p>{% endif %}
+  {% if result.rule %}<p>Priority raised by safety rule (word: "{{ result.rule }}").</p>{% endif %}
+  {% if result.keywords %}<p>Important words: {% for w in result.keywords %}<span class="tag">{{ w }}</span>{% endfor %}</p>{% endif %}
+  {% if result.similar %}<p>{{ result.similar }} similar complaint(s) were already reported.</p>{% endif %}
+  <a class="button" href="{{ url_for('track') if anonymous else url_for('my_complaints') }}">{{ 'Track complaint' if anonymous else 'View my complaints' }}</a>
+</section>
+{% endif %}
+<form method="post" class="card" id="form">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  {% if anonymous %}
+  <p class="reply">Your name, register number and email are <b>not saved</b> with this complaint. Do not type them or other personal details in the text.</p>
+  <label>Department that should handle it<select name="department" required><option value="">Select</option>{% for d in departments %}<option {% if d == department and not result %}selected{% endif %}>{{ d }}</option>{% endfor %}</select></label>
+  {% endif %}
+  <label for="complaint">Your complaint (English)</label>
+  <textarea id="complaint" name="complaint" rows="6" maxlength="1000" required placeholder="e.g. The college bus is late every morning">{{ '' if result else text }}</textarea>
+  <div class="row"><small id="count"></small><button class="button">Submit Complaint</button></div>
+  <p class="error" role="alert">{{ error or "" }}</p>
+  {% if not anonymous %}<small>Staff and the Principal will see your name and register number. To hide them, use <a href="{{ url_for('anonymous') }}">Anonymous Complaint</a>.</small>{% endif %}
+</form>
+{% endblock %}

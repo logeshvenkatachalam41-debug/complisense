@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Welcome, {{ g.user.name }}</h1>
+<p>{{ g.user.register_number }} · {{ g.user.department }} · Year {{ g.user.year }}</p>
+<div class="tiles">
+  <div class="card"><small>My complaints</small><b>{{ total }}</b></div>
+  {% for s in statuses %}<div class="card"><small>{{ s }}</small><b>{{ counts[s] }}</b></div>{% endfor %}
+</div>
+<p><a class="button" href="{{ url_for('analyse') }}">Submit a complaint</a></p>
+<form method="get" class="card">
+  <label for="track">Track a complaint</label>
+  <input id="track" name="track" value="{{ tracking }}" placeholder="CS-2026-XXXXXXXX" required maxlength="30">
+  <button class="button">Track</button>
+</form>
+{% if found %}{% set r = found %}{% include "_complaint.html" %}
+{% elif tracking %}<p class="error">No complaint of yours has this tracking ID.</p>{% endif %}
+{% endblock %}

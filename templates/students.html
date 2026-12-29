@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Registered students</h1>
+<section class="card"><div class="scroll"><table>
+  <tr><th>Name</th><th>Register number</th><th>Department</th><th>Year</th><th>Registered</th></tr>
+  {% for r in rows %}<tr><td>{{ r.name }}</td><td>{{ r.register_number }}</td><td>{{ r.department }}</td><td>{{ r.year }}</td><td>{{ r.created_at }}</td></tr>
+  {% else %}<tr><td colspan="5">No students yet.</td></tr>{% endfor %}
+</table></div></section>
+{% endblock %}

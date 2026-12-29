@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My complaints</h1>
+{% for r in rows %}{% include "_complaint.html" %}
+{% else %}<p>You have not submitted any complaint yet.</p>{% endfor %}
+{% endblock %}
